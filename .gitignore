@@ -1,0 +1,23 @@
+out/
+bin/
+build/
+*.class
+.idea/
+*.iml
+.vscode/
+SmartFolder_Demo*/
+all_code.txt
+.DS_Store
+Thumbs.db
+
+# 本地规则、历史、撤销记录和写入临时文件
+.smartfolder/
+rules.txt
+rules.txt.lock
+rules-*.tmp
+undo_log.txt
+undo_pending.txt
+undo_lock
+history_log.txt
+history_log.txt.lock
+.smartfolder-*.tmp
